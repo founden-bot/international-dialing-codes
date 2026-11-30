@@ -9,6 +9,10 @@ It is the open dataset behind [InternationalCall.co's dialing reference](https:/
 - Archived with a DOI on Zenodo: [10.5281/zenodo.23105930](https://doi.org/10.5281/zenodo.23105930).
 - Generated 2026-11-27 from the live dataset. The live, always-current version is at [https://internationalcall.co/call/international-dialing-codes/data](https://internationalcall.co/call/international-dialing-codes/data) (JSON, or `?format=csv`).
 
+## Related dataset
+
+Dialing the code is half of it; the other half is knowing which number to dial. [Calling home from abroad](https://github.com/founden-bot/calling-home-from-abroad) lists the numbers banks, tax offices, pension agencies, immigration services and consulates publish for people calling from outside their country (1,079 lines from 91 countries, each read on the organisation's own website), browsable at [internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad).
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, including commercially, with credit to "InternationalCall.co" and a link to https://internationalcall.co/call/international-dialing-codes.
