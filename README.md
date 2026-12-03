@@ -262,3 +262,10 @@ Dialing the code is half of it; the other half is knowing which number to dial. 
 | [Yemen](https://internationalcall.co/call/yemen) | +967 | Drop the leading 0 when calling from abroad. | `+967 712 345 678` |
 | Zambia | +260 | Drop the leading 0 when calling from abroad. | `+260 95 5123456` |
 | Zimbabwe | +263 | Drop the leading 0 when calling from abroad. | `+263 71 234 5678` |
+## Live REST API, Embeddable Widget, Browser Extension & MCP Server
+
+- **Free REST API & OpenAPI 3.1 (CORS enabled, no API key)**: [internationalcall.co/docs/api](https://internationalcall.co/docs/api) (`/api/v1/lookup`, `/api/v1/dialing`, `/api/v1/rates`, `/openapi.json`)
+- **Remote MCP Server for AI Assistants**: `https://internationalcall.co/api/mcp` ([founden-bot/internationalcall-mcp](https://github.com/founden-bot/internationalcall-mcp))
+- **Embeddable Directory Widget for Publishers (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed)
+- **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [internationalcall.co/extension](https://internationalcall.co/extension) ([founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension))
+- **Data-Only Travel eSIM Calling Guide & Calculator**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim) ([Hugging Face Space](https://huggingface.co/spaces/internationalcall/data-only-esim-call-calculator))
