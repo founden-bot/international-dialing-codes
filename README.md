@@ -269,3 +269,10 @@ Dialing the code is half of it; the other half is knowing which number to dial. 
 - **Embeddable Directory Widget for Publishers (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed)
 - **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [internationalcall.co/extension](https://internationalcall.co/extension) ([founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension))
 - **Data-Only Travel eSIM Calling Guide & Calculator**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim) ([Hugging Face Space](https://huggingface.co/spaces/internationalcall/data-only-esim-call-calculator))
+
+### Interactive Tools & Overseas Guides
+
+- [Toll-Free Number Lookup From Abroad (1-800, 0800, 1300) on Hugging Face](https://huggingface.co/spaces/internationalcall/toll-free-abroad-lookup)
+- [Live Agency Calling Hours Checker (IRS, USCIS, HMRC, DWP, CRA, ATO) on Hugging Face](https://huggingface.co/spaces/internationalcall/international-call-time-checker)
+- [Call any landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
+- [Make regular phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
