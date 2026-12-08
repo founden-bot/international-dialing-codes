@@ -1,0 +1,168 @@
+country,slug,landline_usd_per_min,mobile_usd_per_min,currency,billing,license,source_url,updated_utc
+"the United States",united-states,0.03,0.03,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/united-states,2026-12-08
+"Canada",canada,0.03,0.03,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/canada,2026-12-08
+"Mexico",mexico,0.03,0.08,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mexico,2026-12-08
+"Brazil",brazil,0.06,0.12,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/brazil,2026-12-08
+"Colombia",colombia,0.07,0.12,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/colombia,2026-12-08
+"Argentina",argentina,0.11,0.58,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/argentina,2026-12-08
+"Peru",peru,0.13,0.28,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/peru,2026-12-08
+"the Dominican Republic",dominican-republic,0.32,0.32,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/dominican-republic,2026-12-08
+"Guatemala",guatemala,0.45,0.55,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/guatemala,2026-12-08
+"El Salvador",el-salvador,0.46,0.48,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/el-salvador,2026-12-08
+"Honduras",honduras,0.56,0.57,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/honduras,2026-12-08
+"Nicaragua",nicaragua,0.69,0.79,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/nicaragua,2026-12-08
+"Jamaica",jamaica,0.77,0.77,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/jamaica,2026-12-08
+"Chile",chile,0.08,0.13,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/chile,2026-12-08
+"Venezuela",venezuela,0.12,0.29,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/venezuela,2026-12-08
+"Ecuador",ecuador,0.52,0.87,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/ecuador,2026-12-08
+"the United Kingdom",united-kingdom,0.03,0.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/united-kingdom,2026-12-08
+"Ireland",ireland,0.09,0.16,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/ireland,2026-12-08
+"Germany",germany,0.05,0.62,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/germany,2026-12-08
+"Switzerland",switzerland,0.08,0.30,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/switzerland,2026-12-08
+"Austria",austria,0.04,0.09,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/austria,2026-12-08
+"Belgium",belgium,0.23,0.92,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/belgium,2026-12-08
+"Sweden",sweden,0.04,0.12,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/sweden,2026-12-08
+"Norway",norway,0.06,0.13,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/norway,2026-12-08
+"France",france,0.04,0.27,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/france,2026-12-08
+"the Netherlands",netherlands,0.46,0.61,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/netherlands,2026-12-08
+"Spain",spain,0.04,0.30,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/spain,2026-12-08
+"Italy",italy,0.03,0.08,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/italy,2026-12-08
+"Portugal",portugal,0.03,0.82,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/portugal,2026-12-08
+"Poland",poland,0.19,0.37,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/poland,2026-12-08
+"Romania",romania,0.03,0.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/romania,2026-12-08
+"Greece",greece,0.31,0.82,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/greece,2026-12-08
+"Turkey",turkey,0.12,0.48,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/turkey,2026-12-08
+"Israel",israel,0.11,0.31,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/israel,2026-12-08
+"Saudi Arabia",saudi-arabia,0.29,0.52,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/saudi-arabia,2026-12-08
+"the United Arab Emirates",united-arab-emirates,0.50,0.60,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/united-arab-emirates,2026-12-08
+"India",india,0.09,0.12,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/india,2026-12-08
+"Pakistan",pakistan,0.26,0.30,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/pakistan,2026-12-08
+"Bangladesh",bangladesh,0.10,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bangladesh,2026-12-08
+"Sri Lanka",sri-lanka,0.48,0.58,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/sri-lanka,2026-12-08
+"Nepal",nepal,0.49,0.51,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/nepal,2026-12-08
+"the Philippines",philippines,0.35,0.49,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/philippines,2026-12-08
+"Vietnam",vietnam,0.30,0.33,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/vietnam,2026-12-08
+"Indonesia",indonesia,0.18,0.18,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/indonesia,2026-12-08
+"Thailand",thailand,0.17,0.17,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/thailand,2026-12-08
+"Malaysia",malaysia,0.10,0.14,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/malaysia,2026-12-08
+"Singapore",singapore,0.08,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/singapore,2026-12-08
+"Japan",japan,0.13,0.31,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/japan,2026-12-08
+"South Korea",south-korea,0.09,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/south-korea,2026-12-08
+"Hong Kong",hong-kong,0.07,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/hong-kong,2026-12-08
+"Taiwan",taiwan,0.20,0.33,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/taiwan,2026-12-08
+"Nigeria",nigeria,0.38,0.39,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/nigeria,2026-12-08
+"Kenya",kenya,0.63,0.65,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/kenya,2026-12-08
+"Ghana",ghana,0.81,0.88,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/ghana,2026-12-08
+"South Africa",south-africa,0.62,0.78,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/south-africa,2026-12-08
+"Egypt",egypt,0.34,0.35,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/egypt,2026-12-08
+"Tanzania",tanzania,0.94,0.99,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/tanzania,2026-12-08
+"Uganda",uganda,1.05,1.07,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/uganda,2026-12-08
+"Senegal",senegal,1.08,1.19,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/senegal,2026-12-08
+"Australia",australia,0.05,0.13,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/australia,2026-12-08
+"New Zealand",new-zealand,0.06,0.14,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/new-zealand,2026-12-08
+"Andorra",andorra,0.10,0.61,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/andorra,2026-12-08
+"Bosnia and Herzegovina",bosnia-and-herzegovina,0.52,1.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bosnia-and-herzegovina,2026-12-08
+"Bulgaria",bulgaria,0.20,0.97,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bulgaria,2026-12-08
+"Cyprus",cyprus,0.28,0.35,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/cyprus,2026-12-08
+"Czechia",czechia,0.08,0.25,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/czechia,2026-12-08
+"Denmark",denmark,0.05,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/denmark,2026-12-08
+"Finland",finland,0.08,0.08,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/finland,2026-12-08
+"the Faroe Islands",faroe-islands,0.11,0.27,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/faroe-islands,2026-12-08
+"Guernsey",guernsey,0.03,0.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/guernsey,2026-12-08
+"Gibraltar",gibraltar,0.15,0.59,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/gibraltar,2026-12-08
+"Hungary",hungary,0.18,0.20,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/hungary,2026-12-08
+"Isle of Man",isle-of-man,0.03,0.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/isle-of-man,2026-12-08
+"Iceland",iceland,0.06,0.09,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/iceland,2026-12-08
+"Jersey",jersey,0.03,0.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/jersey,2026-12-08
+"Liechtenstein",liechtenstein,0.34,0.44,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/liechtenstein,2026-12-08
+"Luxembourg",luxembourg,0.47,0.54,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/luxembourg,2026-12-08
+"Moldova",moldova,0.82,0.97,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/moldova,2026-12-08
+"Malta",malta,0.42,0.94,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/malta,2026-12-08
+"Russia",russia,0.57,0.72,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/russia,2026-12-08
+"Slovakia",slovakia,0.06,0.20,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/slovakia,2026-12-08
+"San Marino",san-marino,0.57,0.57,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/san-marino,2026-12-08
+"Ukraine",ukraine,0.52,0.68,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/ukraine,2026-12-08
+"Albania",albania,0.49,1.20,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/albania,2026-12-08
+"Croatia",croatia,0.46,1.49,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/croatia,2026-12-08
+"Montenegro",montenegro,0.84,1.43,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/montenegro,2026-12-08
+"North Macedonia",north-macedonia,0.68,1.28,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/north-macedonia,2026-12-08
+"Slovenia",slovenia,0.75,1.09,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/slovenia,2026-12-08
+"Armenia",armenia,0.57,0.68,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/armenia,2026-12-08
+"Georgia",georgia,0.61,0.78,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/georgia,2026-12-08
+"Kazakhstan",kazakhstan,0.83,0.83,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/kazakhstan,2026-12-08
+"Kyrgyzstan",kyrgyzstan,0.60,0.64,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/kyrgyzstan,2026-12-08
+"Tajikistan",tajikistan,0.48,0.66,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/tajikistan,2026-12-08
+"Uzbekistan",uzbekistan,0.33,0.33,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/uzbekistan,2026-12-08
+"Bahrain",bahrain,0.38,0.38,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bahrain,2026-12-08
+"Iraq",iraq,0.70,0.77,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/iraq,2026-12-08
+"Jordan",jordan,0.45,0.57,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/jordan,2026-12-08
+"Kuwait",kuwait,0.17,0.22,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/kuwait,2026-12-08
+"Lebanon",lebanon,0.28,0.62,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/lebanon,2026-12-08
+"Oman",oman,0.68,0.69,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/oman,2026-12-08
+"Palestine",palestine,0.70,0.71,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/palestine,2026-12-08
+"Qatar",qatar,0.50,0.66,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/qatar,2026-12-08
+"Yemen",yemen,0.44,0.57,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/yemen,2026-12-08
+"Angola",angola,1.04,1.34,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/angola,2026-12-08
+"Benin",benin,1.00,1.08,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/benin,2026-12-08
+"Botswana",botswana,0.55,0.76,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/botswana,2026-12-08
+"Cape Verde",cape-verde,0.66,0.95,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/cape-verde,2026-12-08
+"Eritrea",eritrea,0.56,0.65,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/eritrea,2026-12-08
+"Libya",libya,0.97,1.02,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/libya,2026-12-08
+"Mauritius",mauritius,0.41,0.48,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mauritius,2026-12-08
+"Mozambique",mozambique,0.74,0.84,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mozambique,2026-12-08
+"Namibia",namibia,0.30,0.31,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/namibia,2026-12-08
+"Réunion",reunion,0.78,1.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/reunion,2026-12-08
+"Rwanda",rwanda,0.91,0.92,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/rwanda,2026-12-08
+"the Sudan",sudan,0.85,1.79,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/sudan,2026-12-08
+"Eswatini",eswatini,0.58,0.73,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/eswatini,2026-12-08
+"Mayotte",mayotte,0.78,1.06,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mayotte,2026-12-08
+"Côte d’Ivoire",cote-d-ivoire,1.20,1.25,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/cote-d-ivoire,2026-12-08
+"Djibouti",djibouti,1.25,1.25,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/djibouti,2026-12-08
+"Liberia",liberia,1.14,1.22,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/liberia,2026-12-08
+"Lesotho",lesotho,1.35,1.81,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/lesotho,2026-12-08
+"Mali",mali,1.14,1.19,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mali,2026-12-08
+"the South Sudan",south-sudan,1.38,1.50,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/south-sudan,2026-12-08
+"Togo",togo,1.34,1.34,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/togo,2026-12-08
+"Anguilla",anguilla,1.00,1.00,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/anguilla,2026-12-08
+"Aruba",aruba,0.28,0.66,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/aruba,2026-12-08
+"Barbados",barbados,0.77,0.77,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/barbados,2026-12-08
+"Bolivia",bolivia,0.50,0.68,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bolivia,2026-12-08
+"the Bahamas",bahamas,0.76,0.76,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bahamas,2026-12-08
+"Costa Rica",costa-rica,0.09,0.21,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/costa-rica,2026-12-08
+"Dominica",dominica,0.97,0.97,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/dominica,2026-12-08
+"Grenada",grenada,0.91,0.91,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/grenada,2026-12-08
+"French Guiana",french-guiana,0.08,0.45,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/french-guiana,2026-12-08
+"Guadeloupe",guadeloupe,0.12,0.63,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/guadeloupe,2026-12-08
+"Guyana",guyana,0.59,0.62,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/guyana,2026-12-08
+"Saint Kitts and Nevis",saint-kitts-and-nevis,0.63,0.63,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/saint-kitts-and-nevis,2026-12-08
+"the Cayman Islands",cayman-islands,0.69,0.69,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/cayman-islands,2026-12-08
+"Martinique",martinique,0.05,0.59,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/martinique,2026-12-08
+"Panama",panama,0.11,0.57,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/panama,2026-12-08
+"Paraguay",paraguay,0.16,0.24,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/paraguay,2026-12-08
+"Suriname",suriname,0.88,0.93,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/suriname,2026-12-08
+"Sint Maarten",sint-maarten,0.30,0.30,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/sint-maarten,2026-12-08
+"Trinidad and Tobago",trinidad-and-tobago,0.56,0.56,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/trinidad-and-tobago,2026-12-08
+"Uruguay",uruguay,0.18,0.54,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/uruguay,2026-12-08
+"Saint Vincent and the Grenadines",saint-vincent-and-the-grenadines,0.90,0.90,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/saint-vincent-and-the-grenadines,2026-12-08
+"the British Virgin Islands",british-virgin-islands,0.78,0.78,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/british-virgin-islands,2026-12-08
+"Saint Lucia",saint-lucia,1.18,1.18,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/saint-lucia,2026-12-08
+"the Turks and Caicos Islands",turks-and-caicos-islands,1.12,1.12,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/turks-and-caicos-islands,2026-12-08
+"Bermuda",bermuda,0.10,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bermuda,2026-12-08
+"Greenland",greenland,0.88,1.30,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/greenland,2026-12-08
+"Puerto Rico",puerto-rico,0.04,0.04,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/puerto-rico,2026-12-08
+"the US Virgin Islands",us-virgin-islands,0.08,0.08,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/us-virgin-islands,2026-12-08
+"Mongolia",mongolia,0.09,0.09,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/mongolia,2026-12-08
+"Macau",macau,1.45,1.45,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/macau,2026-12-08
+"Brunei",brunei,0.59,0.59,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/brunei,2026-12-08
+"Cambodia",cambodia,0.19,0.22,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/cambodia,2026-12-08
+"Myanmar",myanmar,0.60,0.60,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/myanmar,2026-12-08
+"Timor-Leste",timor-leste,1.47,1.47,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/timor-leste,2026-12-08
+"Bhutan",bhutan,0.31,0.31,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/bhutan,2026-12-08
+"American Samoa",american-samoa,0.76,0.76,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/american-samoa,2026-12-08
+"Fiji",fiji,0.83,0.84,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/fiji,2026-12-08
+"Guam",guam,0.10,0.10,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/guam,2026-12-08
+"the Marshall Islands",marshall-islands,0.82,0.82,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/marshall-islands,2026-12-08
+"the Northern Mariana Islands",northern-mariana-islands,0.18,0.18,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/northern-mariana-islands,2026-12-08
+"New Caledonia",new-caledonia,0.91,0.91,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/new-caledonia,2026-12-08
+"Palau",palau,1.00,1.00,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/palau,2026-12-08
+"French Polynesia",french-polynesia,1.21,1.21,USD,per-minute-prepaid,CC-BY-4.0,https://internationalcall.co/call/french-polynesia,2026-12-08
