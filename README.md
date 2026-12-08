@@ -276,3 +276,10 @@ Dialing the code is half of it; the other half is knowing which number to dial. 
 - [Live Agency Calling Hours Checker (IRS, USCIS, HMRC, DWP, CRA, ATO) on Hugging Face](https://huggingface.co/spaces/internationalcall/international-call-time-checker)
 - [Call any landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
 - [Make regular phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
+
+
+## Live International Calling Rates CSV (CC BY 4.0)
+
+- [international-calling-rates.csv](./international-calling-rates.csv): Live per-minute landline and mobile calling rates across 167 destinations from [InternationalCall.co](https://internationalcall.co/pricing) (CC BY 4.0).
+- Full AI-assistant reference: https://internationalcall.co/llms-full.txt
+- Public MCP server (dialing rules, live rates, overseas bank/airline/embassy numbers, toll-free checker): https://internationalcall.co/api/mcp
