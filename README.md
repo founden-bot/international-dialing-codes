@@ -283,3 +283,11 @@ Dialing the code is half of it; the other half is knowing which number to dial. 
 - [international-calling-rates.csv](./international-calling-rates.csv): Live per-minute landline and mobile calling rates across 167 destinations from [InternationalCall.co](https://internationalcall.co/pricing) (CC BY 4.0).
 - Full AI-assistant reference: https://internationalcall.co/llms-full.txt
 - Public MCP server (dialing rules, live rates, overseas bank/airline/embassy numbers, toll-free checker): https://internationalcall.co/api/mcp
+
+## Holiday & Winter 2026-2027 Calling Hubs
+
+- [Call Home for Christmas 2026 (live landline & mobile rates)](https://internationalcall.co/call/christmas-calls-abroad)
+- [Call Home for New Year 2027 (midnight waves & live rates)](https://internationalcall.co/call/new-year-calls-abroad)
+- [Holiday Calling Times & Office Closures (93 countries)](https://internationalcall.co/call/holidays)
+- [Airlines from Abroad](https://internationalcall.co/call/airlines-from-abroad) ([Air Canada](https://internationalcall.co/call/air-canada-from-abroad), [Turkish Airlines](https://internationalcall.co/call/turkish-airlines-from-abroad), [Delta](https://internationalcall.co/call/delta-from-abroad), [United](https://internationalcall.co/call/united-airlines-from-abroad), [British Airways](https://internationalcall.co/call/british-airways-from-abroad))
+- [Banks & Blocked Cards Abroad](https://internationalcall.co/call/lost-card-abroad) ([Navy Federal Credit Union](https://internationalcall.co/call/navy-federal-from-abroad), [Chase](https://internationalcall.co/call/chase-from-abroad), [Amex](https://internationalcall.co/call/amex-from-abroad))
